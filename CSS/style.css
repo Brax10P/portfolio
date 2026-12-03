@@ -1,0 +1,200 @@
+/* Body of the page. Main background */
+body {
+    margin: 0;
+    background-color: #0F172A;
+    color: #F1F5F9;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Heading on the nav bar */
+h1 {
+    margin: 0;
+    padding-left: 8px;
+}
+
+/* Nav bar */
+nav {
+    background-color: #28476B;
+    height: 60px;
+    color: #C0C0C0; 
+    position: sticky;
+    top: 0px;
+    display: flex;
+    align-items: center;
+    padding-left: 8px;
+    border-color: #C0C0C0;
+    border-bottom: solid;
+    justify-content: space-between;
+    padding-right: 8px;
+}
+
+/* Footer bar */
+footer {
+    background-color: #1E3A5F;
+    padding-left: 8px;
+    height: 60px;
+    color: #C0C0C0;
+    display: flex;
+    align-items: center;
+    margin-top: auto;
+    font-size: 14px;
+    justify-content: space-between;
+    padding-right: 8px;
+}
+
+/* Overall box for pic and paragraph */
+.content-box{
+    background-color: #1E3A5F;
+    border: solid;
+    border-color: #C0C0C0;
+    display: flex;
+    color: #C0C0C0; 
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Holds the content boxes */
+.content-container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Image box */
+.content-box img {
+    width: 100%;
+    height: 250px;
+    border-bottom: solid;
+    border-color: #C0C0C0;
+}
+
+/* For links in the content box */
+.content-box a{
+    color: #C0C0C0;
+    margin: auto;
+    font-size: 24px;
+    padding: 10px;
+    text-decoration: none;
+}
+
+/* For the link in the footer */
+footer a{
+    font-size: 24px;
+    text-decoration: none;
+    color: #C0C0C0;
+}
+
+/* Body paragraphs */
+body p{
+    padding-left: 8px;
+}
+
+/* Page titles  */
+.page-title {
+    font-size: 28px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.content-container-about {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+.content-box-about-r{
+    background-color: #1E3A5F;
+    border: solid;
+    border-color: #C0C0C0;
+    display: flex;
+    color: #C0C0C0; 
+    flex: 1;
+    flex-direction: row;
+    align-items: center;
+}
+
+.content-box-about-r img {
+    width: 100%;
+    height: 250px;
+    border-left: solid;
+    border-color: #C0C0C0;
+}
+
+.content-box-about-l{
+    background-color: #1E3A5F;
+    border: solid;
+    border-color: #C0C0C0;
+    display: flex;
+    color: #C0C0C0; 
+    flex: 1;
+    flex-direction: row;
+    align-items: center;
+}
+
+.content-box-about-l img {
+    width: 100%;
+    height: 250px;
+    border-right: solid;
+    border-color: #C0C0C0;
+
+}
+
+/* Hamburger menu */
+.hamburger {
+    background: none;
+    border: none;
+    color: #C0C0C0;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* Nav menu */
+#nav-menu {
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background-color: #1E3A5F;
+    border: solid #C0C0C0;
+    flex-direction: column;
+    min-width: 150px;
+}
+
+/* Nav menu links */
+#nav-menu a {
+    color: #C0C0C0;
+    text-decoration: none;
+    padding: 15px;
+}
+
+/* Nav menu links color for hovering */
+#nav-menu a:hover {
+    background-color: #28476B;
+}
+
+@media (max-width: 650px) {
+    .content-container {
+        flex-direction: column;
+    }
+
+    .content-box-about-l {
+        flex-direction: column;
+    }
+
+    .content-box-about-r {
+        flex-direction: column-reverse;
+    }
+
+    .content-box-about-l img,
+    .content-box-about-r img {
+        border-left: none;
+        border-right: none;
+        border-bottom: solid #C0C0C0;
+        width: 100%;
+    }
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title> Braxton Portfolio</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="js/portfolioScript.js"></script> 
+</head>
+
+<body>
+    <nav>
+        <h1>Braxton Prendergast</h1>
+            <button class="hamburger" onclick="toggleMenu()">
+            &#9776;
+        </button>
+
+        <div id="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+    <h2 class="page-title"> Projects</h2>
+    <main class="content-container">
+        <div class="content-box">
+            <img src="images/tictactoe.jpg"
+                alt="TicTacToe">
+            <a href="https://github.com/Brax10P/TicTacToe"
+                target="_blank"
+                onmouseover="changeColor(this)"
+                onmouseout="resetColor(this)">
+                TicTacToe</a>
+            <p>This project is written in C language. It is a server and a client
+                communicating via sockets locally. The player plays against the computer,
+                with the game handling happening on the server side!
+            </p>
+        </div>
+        <div class="content-box">
+            <img src="images/galactic gambit.png"
+                alt="Galactic Gambit">
+            <a href="https://github.com/Brax10P/Galactic-Gambit"
+                target="_blank"
+                onmouseover="changeColor(this)"
+                onmouseout="resetColor(this)">
+                Galactic Gambit</a>
+            <p>This was my final project for my CS151 class. Written in C++,
+                it is a collaboration with two other students. It utilizes SFML to 
+                give the game a graphical interface. Play blackjack, and try to beat the dealer!
+            </p>
+        </div>
+        <div class="content-box">
+            <img src="images/stock market.jpg"
+                alt="Web Scraper">
+            <a href="https://github.com/Brax10P/Web-Scraper-Assignment"
+                target="_blank"
+                onmouseover="changeColor(this)"
+                onmouseout="resetColor(this)">
+                Web Scraper</a>
+            <p>This was my first project written in Python. It is a web scraper that 
+                takes data from the Yahoo Finance website and puts information about a stock
+                the user inputs into a folder, comparing the current price with past prices!
+            </p>
+        </div>
+    </main>
+    <footer> 
+        <p> Made by Braxton Prendergast for CS210 Fall 2026</p>
+        <a href="index.html"
+            onmouseover="changeColor(this)"
+            onmouseout="resetColor(this)">
+        Home</a>
+    </footer>
+</body>
+

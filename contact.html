@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title> Braxton Portfolio</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="js/portfolioScript.js"></script>
+</head>
+
+<body>
+    <nav>
+        <h1>Braxton Prendergast</h1>
+            <button class="hamburger" onclick="toggleMenu()">
+            &#9776;
+        </button>
+
+        <div id="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+    <h2 class="page-title"> Send Me an Email!</h2>
+    <main class="content-container">
+        <div class="content-box">
+            <img src="images/outlook.jpg"
+                alt="Email Logo">
+            <a href="mailto:bprendergast12@hotmail.com"
+                onmouseover="changeColor(this)"
+                onmouseout="resetColor(this)">
+            Personal Email</a>
+        </div>
+        <div class="content-box">
+            <img src="images/nic logo.png"
+                alt="NIC Logo">
+            <a href="mailto:jbprendergast@nic.edu"
+                onmouseover="changeColor(this)"
+                onmouseout="resetColor(this)">
+            North Idaho College Email</a>
+        </div>
+        <div class="content-box">
+            <img src="images/uofi logo.jpg"
+                alt="University of Idaho Logo">
+            <a href="mailto:pren5556@vandals.uidaho.edu"
+                onmouseover="changeColor(this)"
+                onmouseout="resetColor(this)">
+            University of Idaho Email</a>
+        </div>
+    </main>
+    <footer> 
+        <p> Made by Braxton Prendergast for CS210 Fall 2026</p>
+        <a href="index.html"
+            onmouseover="changeColor(this)"
+            onmouseout="resetColor(this)">
+        Home</a>
+    </footer>
+</body>
+

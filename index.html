@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title> Braxton Portfolio</title>
+    <link rel="icon" 
+            type="image/png" 
+            sizes="32x32" 
+            href="./images/smiley2.png">
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="js/portfolioScript.js"></script> 
+</head>
+
+<body>
+    <nav>
+        <h1>Braxton Prendergast</h1>
+            <button class="hamburger" onclick="toggleMenu()">
+            &#9776;
+        </button>
+
+        <div id="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+    
+    <h2 class="page-title"> Computer Science Portfolio Website</h2> 
+    <main class="content-container">
+        <div class="content-box">
+            <img src="images/test picture.png"
+                alt="Picture of me">
+            <a href="about.html"
+                onmouseover="changeColor(this)"
+                onmouseout="resetColor(this)">
+                About Me</a>
+        </div>
+        <div class="content-box">
+            <img src="images/picture of laptop.jpg"
+                alt="Picture of Laptop">
+            <a href="projects.html"
+                onmouseover="changeColor(this)"
+                onmouseout="resetColor(this)">
+                Projects</a>
+        </div>
+        <div class="content-box">
+            <img src="images/email.jpg"
+                alt="Email Icon">
+            <a href="contact.html"
+                onmouseover="changeColor(this)"
+                onmouseout="resetColor(this)">
+                Contact Me</a>
+        </div>
+    </main>
+    <footer> 
+        <p> Made by Braxton Prendergast for CS210 Fall 2026</p>
+        <a href="index.html"
+            onmouseover="changeColor(this)"
+            onmouseout="resetColor(this)">
+            Home</a>
+    </footer>
+</body>
+
